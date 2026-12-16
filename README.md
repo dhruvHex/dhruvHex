@@ -108,6 +108,26 @@ class DhruvParikh:
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🧪 ai-web-tester</h3>
+      <p>AI-powered automated web testing &amp; QA runner for validating web flows, UI states, and end-to-end checks.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Private-30363D?style=flat-square" alt="Private" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/AI%20Testing-58A6FF?style=flat-square" alt="AI Testing" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📐 ai-estimation-generator</h3>
+      <p>Intelligent project scope &amp; cost estimation generator powered by Python and AI-assisted requirement analysis.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Private-30363D?style=flat-square" alt="Private" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/AI%20Automation-6E40C9?style=flat-square" alt="AI Automation" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🔐 VMS_SAAS_Python</h3>
       <p>Enterprise visitor & gate-pass management suite with role-based permissions, kiosk flows & automated email notifications.</p>
       <p>
