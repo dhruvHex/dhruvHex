@@ -64,10 +64,10 @@ class DhruvParikh:
 
 <div align="center">
   <a href="https://github.com/dhruvHex/vms_saas_v1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvHex&repo=vms_saas_v1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="vms_saas_v1" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvHex&repo=vms_saas_v1&theme=tokyonight&hide_border=true" alt="vms_saas_v1" />
   </a>
   <a href="https://github.com/dhruvHex/lorawan_gps_tracking">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvHex&repo=lorawan_gps_tracking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="lorawan_gps_tracking" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvHex&repo=lorawan_gps_tracking&theme=tokyonight&hide_border=true" alt="lorawan_gps_tracking" />
   </a>
 </div>
 
@@ -78,21 +78,42 @@ class DhruvParikh:
 | [**Visitor Management System**](https://github.com/dhruvHex/vms_saas_v1) | Multi-tenant SaaS visitor registration, QR gate-pass verification, check-in/out & dashboards | `Django` `DRF` `MySQL` `JS` |
 | [**LoRaWAN GPS Tracking**](https://github.com/dhruvHex/lorawan_gps_tracking) | Real-time IoT device telemetry, GPS coordinate tracking & live location monitoring | `Python` `Django` `MySQL` |
 | **AI Invoice Extraction** | Automated structured data extraction from PDF invoices, scans & images using local LLMs | `Python` `Django` `Ollama` |
+| **Hexagon LeadEngine** | Automated B2B lead discovery, scraping, enrichment & pipeline management | `Python` `Django` `Scrapy` |
 | **Computer Vision Suite** | Real-time face recognition and PPE safety gear detection pipeline | `Python` `OpenCV` `YOLOv8` |
+
+---
+
+## 📈 Contribution Graph & Activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhruvHex&theme=tokyonight" alt="Dhruv's Contribution Graph & Summary" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dhruvHex&theme=tokyonight&utcOffset=5.5" alt="Commits by Hour (IST)" />
+  <img height="175" src="https://streak-stats.demolab.com?user=dhruvHex&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<!-- Uncomment after pushing and running `.github/workflows/snake.yml` once to generate the `output` branch:
+<br/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvHex/dhruvHex/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhruvHex/dhruvHex/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dhruvHex/dhruvHex/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+-->
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruvHex&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&rank_icon=github" alt="Dhruv's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvHex&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dhruvHex&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruvHex&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Dhruv's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvHex&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
