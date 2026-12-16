@@ -92,8 +92,8 @@ class DhruvParikh:
 <br/>
 
 <div align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dhruvHex&theme=tokyonight&utcOffset=5.5" alt="Commits by Hour (IST)" />
-  <img height="175" src="https://streak-stats.demolab.com?user=dhruvHex&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dhruvHex&theme=tokyonight&utcOffset=5.5" alt="Commits by Hour (IST)" />
+  <img height="160" src="https://streak-stats.demolab.com?user=dhruvHex&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <!-- Uncomment after pushing and running `.github/workflows/snake.yml` once to generate the `output` branch:
@@ -112,8 +112,8 @@ class DhruvParikh:
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruvHex&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Dhruv's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvHex&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dhruvHex&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Dhruv's GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvHex&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
