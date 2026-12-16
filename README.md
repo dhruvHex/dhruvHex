@@ -1,73 +1,120 @@
-# 👋 Hi, I'm Dhruv Parikh
+<div align="center">
 
-### 🐍 Python & Django Developer | Backend Developer | AI Enthusiast
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Dhruv%20Parikh&fontSize=46&fontColor=58A6FF&fontAlignY=38&desc=Python%20%26%20Django%20Developer%20%7C%20Backend%20%26%20AI%20Enthusiast&descSize=16&descAlignY=60&descColor=C9D1D9&animation=fadeIn" width="100%" alt="Dhruv Parikh Header" />
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Python+Developer;Django+%7C+DRF+%7C+REST+APIs;Backend+Development+Enthusiast;Exploring+AI+%26+Automation](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Python+Developer;Django+%7C+DRF+%7C+REST+APIs;Backend+Development+Enthusiast;Exploring+AI+%26+Automation)" alt="Typing SVG" />
-\</p>
+<!-- Animated Typing SVG -->
+<a href="https://github.com/dhruvHex">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Python+%26+Django+Backend+Developer;Building+Scalable+REST+APIs+%26+SaaS+Apps;Exploring+AI%2C+LLMs+(Ollama)+%26+Computer+Vision;IoT+%26+LoRaWAN+Tracking+Solutions" alt="Typing SVG" />
+</a>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Welcome%20To%20My%20Profile&fontSize=30&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=180\&section=header\&text=Welcome%20To%20My%20Profile\&fontSize=30\&fontColor=ffffff\&animation=fadeIn)" width="100%" />
-\</p>
+<br/>
 
-## 🚀 About Me
+<!-- Status & Quick Badges -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=dhruvHex&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/dhruvHex?tab=followers">
+    <img src="https://img.shields.io/github/followers/dhruvHex?label=Followers&style=for-the-badge&color=203A43&logo=github" alt="GitHub Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Ahmedabad%2C%20India-0F2027?style=for-the-badge&logo=googlemaps&logoColor=58A6FF" alt="Ahmedabad, India" />
+  <a href="mailto:dhruv.parikh@hexagoninfosoft.in">
+    <img src="https://img.shields.io/badge/Email-Let's%20Talk-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-- 💻 Python & Django Developer
-- 🔭 Working on scalable web applications and REST APIs
-- 🐍 Skilled in Python, Django and Django REST Framework
-- 🗄️ Database experience with MySQL and PostgreSQL
-- 🤖 Exploring Artificial Intelligence and Computer Vision
-- ⚛️ Basic knowledge of React.js
-- 🌱 Always learning and improving my development skills
-- 📍 Ahmedabad, Gujarat, India
+</div>
 
-## 🛠️ Tech Stack
+---
 
-### Backend Development
+## 👨‍💻 About Me
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,django,fastapi](https://skillicons.dev/icons?i=python,django,fastapi)" />
-\</p>
+```python
+class DhruvParikh:
+    role = "Python & Django Developer"
+    location = "Ahmedabad, Gujarat, India"
+    focus = ["Scalable Backends", "REST APIs", "SaaS Systems", "AI & Computer Vision"]
+    databases = ["MySQL", "PostgreSQL", "Redis"]
+    exploring = ["YOLOv8", "Ollama / Local LLMs", "FastAPI", "React.js"]
 
-### Frontend Development
+    def motto(self) -> str:
+        return "Build clean, reliable systems that solve real-world operational problems."
+```
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,react](https://skillicons.dev/icons?i=html,css,js,bootstrap,react)" />
-\</p>
+- 🔭 Building **scalable web applications, SaaS platforms, and RESTful APIs** with Python, Django & DRF
+- 🤖 Developing **AI & Computer Vision** solutions — document/invoice extraction with **Ollama** and real-time detection with **OpenCV & YOLOv8**
+- 📡 Experienced in **IoT / LoRaWAN GPS tracking** and enterprise **Visitor Management Systems**
+- 🗄️ Designing reliable relational & caching layers with **MySQL, PostgreSQL, and Redis**
+- 🌱 Continuously sharpening system design, Docker workflows, and modern **React.js** frontends
 
-### Database & Tools
+---
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,docker,vscode,linux](https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,docker,vscode,linux)" /> \</p>
+## 🛠️ Tech Stack & Tools
 
-### AI & Computer Vision
+| Category | Stack |
+| :--- | :--- |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=python,django,fastapi" alt="Backend" /><br/><img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white" alt="DRF" /> <img src="https://img.shields.io/badge/REST%20APIs-1F6FEB?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" alt="Frontend" /> |
+| **Databases & Caching** | <img src="https://skillicons.dev/icons?i=mysql,postgres,redis" alt="Databases" /> |
+| **AI & Computer Vision** | <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" /><br/><img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=black" alt="YOLOv8" /> <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> |
+| **DevOps & Workflow** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" alt="Tools" /> |
 
-\<p> \<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)" /> \</p>
+---
 
 ## 💼 Featured Projects
 
-| Project                   | Description                                            | Technology             |
-| ------------------------- | ------------------------------------------------------ | ---------------------- |
-| Visitor Management System | Visitor registration, QR verification and check-in/out | Django, MySQL          |
-| AI Invoice Extraction     | Extract invoice data from PDF, images and documents    | Django, Python, Ollama |
-| Computer Vision           | Real-time face and PPE detection                       | Python, OpenCV, YOLOv8 |
-| Device Tracking System    | GPS tracking and location monitoring                   | Django, MySQL          |
+<div align="center">
+  <a href="https://github.com/dhruvHex/vms_saas_v1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvHex&repo=vms_saas_v1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="vms_saas_v1" />
+  </a>
+  <a href="https://github.com/dhruvHex/lorawan_gps_tracking">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvHex&repo=lorawan_gps_tracking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="lorawan_gps_tracking" />
+  </a>
+</div>
 
-## 📊 GitHub Statistics
+<br/>
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+| Project | Highlights | Core Tech |
+| :--- | :--- | :--- |
+| [**Visitor Management System**](https://github.com/dhruvHex/vms_saas_v1) | Multi-tenant SaaS visitor registration, QR gate-pass verification, check-in/out & dashboards | `Django` `DRF` `MySQL` `JS` |
+| [**LoRaWAN GPS Tracking**](https://github.com/dhruvHex/lorawan_gps_tracking) | Real-time IoT device telemetry, GPS coordinate tracking & live location monitoring | `Python` `Django` `MySQL` |
+| **AI Invoice Extraction** | Automated structured data extraction from PDF invoices, scans & images using local LLMs | `Python` `Django` `Ollama` |
+| **Computer Vision Suite** | Real-time face recognition and PPE safety gear detection pipeline | `Python` `OpenCV` `YOLOv8` |
 
-## 🔥 Contribution Streak
+---
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruvHex&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&rank_icon=github" alt="Dhruv's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvHex&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=dhruvHex&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+</div>
+
+---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
-\</p>
+<a href="mailto:dhruv.parikh@hexagoninfosoft.in">
+  <img src="https://img.shields.io/badge/Email-dhruv.parikh%40hexagoninfosoft.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/dhruvHex">
+  <img src="https://img.shields.io/badge/GitHub-dhruvHex-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<!-- Uncomment and replace with your LinkedIn URL when ready:
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+-->
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=18&fontColor=C9D1D9&fontAlignY=65" width="100%" alt="Footer" />
+
+</div>
