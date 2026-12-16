@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Dhruv%20Parikh&fontSize=46&fontColor=58A6FF&fontAlignY=38&desc=Python%20%26%20Django%20Developer%20%7C%20Backend%20%26%20AI%20Enthusiast&descSize=16&descAlignY=60&descColor=C9D1D9&animation=fadeIn" width="100%" alt="Dhruv Parikh Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Dhruv%20Parikh&fontSize=46&fontColor=58A6FF&fontAlignY=38&desc=Python%20%E2%80%A2%20Django%20%E2%80%A2%20Backend%20%E2%80%A2%20AI%20Enthusiast&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Dhruv Parikh Header" />
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/dhruvHex">
